@@ -1,0 +1,3 @@
+pin-depends: [
+  ["handsome.dev" "git+https://github.com/enetsee/handsome.git#791354a37e461573baefae134ea3ca2d22f1c42c"]
+]

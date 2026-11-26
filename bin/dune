@@ -1,0 +1,4 @@
+(executable
+ (public_name lamut_op_sem)
+ (name main)
+ (libraries lamut_op_sem))
